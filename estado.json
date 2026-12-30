@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T14:38:01.199941Z",
+  "atualizadoEm": "2026-12-30T14:39:38.445117Z",
   "tarefas": [
     {
       "agentId": "tik",
@@ -19,12 +19,12 @@
       "agentName": "Reels",
       "area": "Redes Sociais",
       "title": "Check completo: Facebook, TikTok e Instagram",
-      "detail": "",
-      "status": "working",
-      "progress": 5,
+      "detail": "Check completo: Facebook 725 seguidores, 477 mil views/7d, desafio 816 mil/1M no ritmo; Instagram 181 seguidores estagnado. Grade cheia. Pendência: calendário 11/01 15h.",
+      "status": "done",
+      "progress": 100,
       "createdAt": "2026-12-30T14:37:52.971153Z",
-      "updatedAt": "2026-12-30T14:37:52.971186Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-30T14:39:38.445110Z",
+      "completedAt": "2026-12-30T14:39:38.445058Z",
       "source": "chat"
     },
     {
