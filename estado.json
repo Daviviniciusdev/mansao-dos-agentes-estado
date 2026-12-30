@@ -1,6 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T03:33:18.145249Z",
+  "atualizadoEm": "2026-12-30T03:34:14.641025Z",
   "tarefas": [
+    {
+      "agentId": "garimpo",
+      "agentName": "Garimpo",
+      "area": "Ofertas/Telegram",
+      "title": "Garimpando ofertas pro canal Telegram",
+      "detail": "",
+      "status": "working",
+      "progress": 5,
+      "createdAt": "2026-12-30T03:34:14.640975Z",
+      "updatedAt": "2026-12-30T03:34:14.641015Z",
+      "completedAt": null,
+      "source": "chat"
+    },
     {
       "agentId": "bolsa",
       "agentName": "Bolsa",
