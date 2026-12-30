@@ -1,6 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T03:34:14.641025Z",
+  "atualizadoEm": "2026-12-30T04:28:30.323158Z",
   "tarefas": [
+    {
+      "agentId": "reels",
+      "agentName": "Reels",
+      "area": "Redes Sociais",
+      "title": "Verificando a página PuroPc no Facebook",
+      "detail": "",
+      "status": "working",
+      "progress": 5,
+      "createdAt": "2026-12-30T04:28:30.323093Z",
+      "updatedAt": "2026-12-30T04:28:30.323147Z",
+      "completedAt": null,
+      "source": "chat"
+    },
     {
       "agentId": "garimpo",
       "agentName": "Garimpo",
