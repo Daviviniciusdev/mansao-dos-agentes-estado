@@ -1,0 +1,18 @@
+{
+  "atualizadoEm": "2026-12-30T03:27:19.307338Z",
+  "tarefas": [
+    {
+      "agentId": "pixel",
+      "agentName": "Pixel",
+      "area": "Design",
+      "title": "Teste ao vivo do canal externo",
+      "detail": "",
+      "status": "working",
+      "progress": 5,
+      "createdAt": "2026-12-30T03:27:19.307324Z",
+      "updatedAt": "2026-12-30T03:27:19.307329Z",
+      "completedAt": null,
+      "source": "chat"
+    }
+  ]
+}
