@@ -1,17 +1,17 @@
 {
-  "atualizadoEm": "2026-12-30T04:30:19.717581Z",
+  "atualizadoEm": "2026-12-30T04:31:39.192624Z",
   "tarefas": [
     {
       "agentId": "reels",
       "agentName": "Reels",
       "area": "Redes Sociais",
       "title": "Investigando o reel PS4/GTA6 com 2 views",
-      "detail": "",
-      "status": "working",
-      "progress": 5,
+      "detail": "Reel PS4/GTA6: público, 2 views, sem restrição da Página — distribuição limitada silenciosa do reel específico (provável duplicado/áudio). Outro reel de 27/12 também morto (15 views). Recomendação: manter; se republicar, variar capa/título.",
+      "status": "done",
+      "progress": 100,
       "createdAt": "2026-12-30T04:30:19.717536Z",
-      "updatedAt": "2026-12-30T04:30:19.717571Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-30T04:31:39.192615Z",
+      "completedAt": "2026-12-30T04:31:39.192552Z",
       "source": "chat"
     },
     {
