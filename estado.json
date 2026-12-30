@@ -1,6 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T04:43:07.353491Z",
+  "atualizadoEm": "2026-12-30T14:37:52.971196Z",
   "tarefas": [
+    {
+      "agentId": "reels",
+      "agentName": "Reels",
+      "area": "Redes Sociais",
+      "title": "Check completo: Facebook, TikTok e Instagram",
+      "detail": "",
+      "status": "working",
+      "progress": 5,
+      "createdAt": "2026-12-30T14:37:52.971153Z",
+      "updatedAt": "2026-12-30T14:37:52.971186Z",
+      "completedAt": null,
+      "source": "chat"
+    },
     {
       "agentId": "tik",
       "agentName": "Tik",
