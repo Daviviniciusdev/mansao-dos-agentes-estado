@@ -1,17 +1,17 @@
 {
-  "atualizadoEm": "2026-12-30T04:42:25.441184Z",
+  "atualizadoEm": "2026-12-30T04:43:07.353491Z",
   "tarefas": [
     {
       "agentId": "tik",
       "agentName": "Tik",
       "area": "Redes Sociais",
       "title": "Analisando os posts do TikTok @puropcoficial",
-      "detail": "",
-      "status": "working",
-      "progress": 5,
+      "detail": "TikTok @puropcoficial: 348 seguidores (faltam 652 pros 1.000 do Shop), crescimento estagnado (+2 em 12 dias), 138 vídeos, 70,7 mil curtidas. Grade 2/dia até 22/01. Recomendação: manter ritmo, temas tipo virais antigos, CTA pra seguir e divulgação cruzada.",
+      "status": "done",
+      "progress": 100,
       "createdAt": "2026-12-30T04:42:25.441137Z",
-      "updatedAt": "2026-12-30T04:42:25.441174Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-30T04:43:07.353484Z",
+      "completedAt": "2026-12-30T04:43:07.353431Z",
       "source": "chat"
     },
     {
