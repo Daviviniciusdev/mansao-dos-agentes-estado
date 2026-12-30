@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T03:32:12.119097Z",
+  "atualizadoEm": "2026-12-30T03:32:46.576571Z",
   "tarefas": [
     {
       "agentId": "bolsa",
@@ -7,11 +7,11 @@
       "area": "Financeiro",
       "title": "Relatório da carteira no pregão de hoje",
       "detail": "",
-      "status": "working",
-      "progress": 5,
+      "status": "done",
+      "progress": 100,
       "createdAt": "2026-12-30T03:32:12.119035Z",
-      "updatedAt": "2026-12-30T03:32:12.119084Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-30T03:32:46.576565Z",
+      "completedAt": "2026-12-30T03:32:46.576531Z",
       "source": "chat"
     },
     {
