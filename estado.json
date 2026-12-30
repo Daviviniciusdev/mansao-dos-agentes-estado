@@ -1,17 +1,17 @@
 {
-  "atualizadoEm": "2026-12-30T04:28:30.323158Z",
+  "atualizadoEm": "2026-12-30T04:29:06.781783Z",
   "tarefas": [
     {
       "agentId": "reels",
       "agentName": "Reels",
       "area": "Redes Sociais",
       "title": "Verificando a página PuroPc no Facebook",
-      "detail": "",
-      "status": "working",
-      "progress": 5,
+      "detail": "Página PuroPc: 724 seguidores (+27), ~577 mil views em 7 dias (+169%). Reels de 29/12 certos nos 3 horários (PS5 Pro 14,2 mil views). Grade completa até 10/01. Desafio: 816.333/1.000.000 oficial, ritmo acima do necessário. Alerta: reel PS4/GTA6 de 28/12 com só 2 views.",
+      "status": "done",
+      "progress": 100,
       "createdAt": "2026-12-30T04:28:30.323093Z",
-      "updatedAt": "2026-12-30T04:28:30.323147Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-30T04:29:06.781776Z",
+      "completedAt": "2026-12-30T04:29:06.781737Z",
       "source": "chat"
     },
     {
