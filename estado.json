@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-30T03:32:46.576571Z",
+  "atualizadoEm": "2026-12-30T03:33:18.145249Z",
   "tarefas": [
     {
       "agentId": "bolsa",
@@ -20,11 +20,11 @@
       "area": "Design",
       "title": "Teste ao vivo do canal externo",
       "detail": "",
-      "status": "working",
-      "progress": 5,
+      "status": "done",
+      "progress": 100,
       "createdAt": "2026-12-30T03:27:19.307324Z",
-      "updatedAt": "2026-12-30T03:27:19.307329Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-30T03:33:18.145242Z",
+      "completedAt": "2026-12-30T03:33:18.145208Z",
       "source": "chat"
     }
   ]
