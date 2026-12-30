@@ -1,17 +1,17 @@
 {
-  "atualizadoEm": "2026-12-30T14:39:38.445117Z",
+  "atualizadoEm": "2026-12-30T14:39:50.425897Z",
   "tarefas": [
     {
       "agentId": "tik",
       "agentName": "Tik",
       "area": "Redes Sociais",
       "title": "Check completo: Facebook, TikTok e Instagram",
-      "detail": "",
-      "status": "working",
-      "progress": 5,
+      "detail": "Check completo TikTok: 348 seguidores estagnado, grade 50 agendados até 23/01. Post das 11h30 de hoje não confirmado publicamente.",
+      "status": "done",
+      "progress": 100,
       "createdAt": "2026-12-30T14:38:01.199881Z",
-      "updatedAt": "2026-12-30T14:38:01.199915Z",
-      "completedAt": null,
+      "updatedAt": "2026-12-30T14:39:50.425890Z",
+      "completedAt": "2026-12-30T14:39:50.425856Z",
       "source": "chat"
     },
     {
