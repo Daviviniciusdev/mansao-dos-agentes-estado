@@ -1,6 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T04:31:39.192624Z",
+  "atualizadoEm": "2026-12-30T04:42:25.441184Z",
   "tarefas": [
+    {
+      "agentId": "tik",
+      "agentName": "Tik",
+      "area": "Redes Sociais",
+      "title": "Analisando os posts do TikTok @puropcoficial",
+      "detail": "",
+      "status": "working",
+      "progress": 5,
+      "createdAt": "2026-12-30T04:42:25.441137Z",
+      "updatedAt": "2026-12-30T04:42:25.441174Z",
+      "completedAt": null,
+      "source": "chat"
+    },
     {
       "agentId": "reels",
       "agentName": "Reels",
