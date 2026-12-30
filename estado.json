@@ -1,6 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T04:29:06.781783Z",
+  "atualizadoEm": "2026-12-30T04:30:19.717581Z",
   "tarefas": [
+    {
+      "agentId": "reels",
+      "agentName": "Reels",
+      "area": "Redes Sociais",
+      "title": "Investigando o reel PS4/GTA6 com 2 views",
+      "detail": "",
+      "status": "working",
+      "progress": 5,
+      "createdAt": "2026-12-30T04:30:19.717536Z",
+      "updatedAt": "2026-12-30T04:30:19.717571Z",
+      "completedAt": null,
+      "source": "chat"
+    },
     {
       "agentId": "reels",
       "agentName": "Reels",
