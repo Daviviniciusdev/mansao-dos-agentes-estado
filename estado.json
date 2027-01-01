@@ -1,6 +1,19 @@
 {
-  "atualizadoEm": "2026-12-30T14:39:50.425897Z",
+  "atualizadoEm": "2027-01-01T00:43:41.991711Z",
   "tarefas": [
+    {
+      "agentId": "reels",
+      "agentName": "Reels",
+      "area": "Redes Sociais",
+      "title": "Publicando o Feliz Ano Novo 2027 no Facebook e Instagram",
+      "detail": "",
+      "status": "working",
+      "progress": 5,
+      "createdAt": "2027-01-01T00:43:41.991666Z",
+      "updatedAt": "2027-01-01T00:43:41.991701Z",
+      "completedAt": null,
+      "source": "chat"
+    },
     {
       "agentId": "tik",
       "agentName": "Tik",
